@@ -151,6 +151,6 @@ Manager shared a 15-day plan on 2026-12-03 (2 hrs/day, Git folder per day, mini-
 | Plan day | Mini-task | Status |
 |---|---|---|
 | 1 | Token-cost calculator | Done 2026-12-03 — independent with guidance (needed pricing maths explained; fixed trailing-comma tuple bug `USD_TO_INR = 84,`). Committed. Git repo set up (main branch, .gitignore). Jupyter not yet covered. |
-| 2 | Number-guessing game | Next |
-| 3 | Word-frequency counter + chat list | Pending (also enumerate/zip, copy/deepcopy, collections) |
+| 2 | Number-guessing game | Done 2026-12-03 — with step-by-step guidance (indentation of break, for-else placement, `{x}` set-literal print bug). Committed. Cosmetic: final `print(secret)` left outside for-else. |
+| 3 | Word-frequency counter + chat list | In progress 2026-12-03 (also enumerate/zip, copy/deepcopy, collections) |
 | 4–15 | — | Not started |
