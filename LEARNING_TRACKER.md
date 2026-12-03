@@ -142,3 +142,15 @@
 ## Weekly summaries
 
 _Generated every Friday (last working day of the week), plus a final summary on Day 30._
+
+---
+
+## Switched to the manager's 15-Day Python-for-AI plan (2026-12-03)
+Manager shared a 15-day plan on 2026-12-03 (2 hrs/day, Git folder per day, mini-tasks mandatory). Days 1–5 concepts were already covered via the self-paced plan; the catch-up is the mini-tasks + missing topics.
+
+| Plan day | Mini-task | Status |
+|---|---|---|
+| 1 | Token-cost calculator | Done 2026-12-03 — independent with guidance (needed pricing maths explained; fixed trailing-comma tuple bug `USD_TO_INR = 84,`). Committed. Git repo set up (main branch, .gitignore). Jupyter not yet covered. |
+| 2 | Number-guessing game | Next |
+| 3 | Word-frequency counter + chat list | Pending (also enumerate/zip, copy/deepcopy, collections) |
+| 4–15 | — | Not started |
