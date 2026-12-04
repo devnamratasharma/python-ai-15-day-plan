@@ -152,5 +152,6 @@ Manager shared a 15-day plan on 2026-12-03 (2 hrs/day, Git folder per day, mini-
 |---|---|---|
 | 1 | Token-cost calculator | Done 2026-12-03 — independent with guidance (needed pricing maths explained; fixed trailing-comma tuple bug `USD_TO_INR = 84,`). Committed. Git repo set up (main branch, .gitignore). Jupyter not yet covered. |
 | 2 | Number-guessing game | Done 2026-12-03 — with step-by-step guidance (indentation of break, for-else placement, `{x}` set-literal print bug). Committed. Cosmetic: final `print(secret)` left outside for-else. |
-| 3 | Word-frequency counter + chat list | In progress 2026-12-03 (also enumerate/zip, copy/deepcopy, collections) |
-| 4–15 | — | Not started |
+| 3 | Word-frequency counter + chat list | Done 2026-12-03 (committed adcbf2e) — guided step by step. Topics: enumerate, zip, copy vs deepcopy (needed easy→tough steps; then 4/4 correct), Counter, defaultdict, deque (maxlen), namedtuple — finished 2026-12-04. |
+| 4 | Chat-log parser | Mini-task working 2026-12-04 (load JSON, Counter per role, strip + drop empty, dump cleaned JSON) — guided; fixed relative-path FileNotFoundError, with-block indent, json.dump args. Topics done: write/read txt, print end, json load/dump/loads/dumps, csv writer/DictReader, pathlib. Pending: re, datetime. |
+| 5–15 | — | Not started |
