@@ -15,8 +15,8 @@ Full plan (PDF): [docs/15-day-plan.pdf](docs/15-day-plan.pdf) · Detailed progre
 | 3 | Lists, tuples, sets, dicts | Word-frequency counter | ✅ Done (3–4 Dec) |
 | 4 | Strings and files (txt, CSV, JSON) | Chat-log parser | ✅ Done (4, 7 Dec) |
 | 5 | Functions and type hints | Text-cleaning module | ✅ Done (7 Dec) |
-| 6 | Modules, packages, errors, logging | Robust file loader | 🟡 In progress (7–9 Dec) |
-| 7 | OOP and dataclasses | Message / Conversation classes | ⬜ |
+| 6 | Modules, packages, errors, logging | Robust file loader | ✅ Done (7–9 Dec) |
+| 7 | OOP and dataclasses | Message / Conversation classes | 🟡 In progress (9 Dec) |
 | 8 | Generators, decorators, context managers | Retry decorator + streaming generator | ⬜ |
 | 9 | Typing deep-dive + Pydantic | Validate LLM JSON output | ⬜ |
 | 10 | HTTP APIs, env vars, first LLM call | CLI chatbot | ⬜ |
@@ -61,20 +61,20 @@ Gaps left open in finished days: Jupyter notebooks (Day 1); `*args`/`**kwargs`, 
 - [x] Mini-task: text-cleaning module (`clean_text`, `remove_stopwords`, `chunk_text`) → `days/day05/text_utils.py`
 - [ ] Revisit: `*args`/`**kwargs`, docstrings, mutable default argument trap (`def f(items=[])`)
 
-### Day 6: Modules, packages and errors 🟡
+### Day 6: Modules, packages and errors ✅
 - [x] `import`, your own modules, `if __name__ == "__main__":` → `days/day06/utils.py`, `main.py`
 - [x] `try`/`except`/`else`/`finally`, raising errors, custom exceptions
 - [x] `logging` to a file instead of `print`
 - [x] Mini-task: robust file loader (`.txt`/`.csv`/`.json`, clear errors, logging) → `days/day06/file_loader.py`
 - [x] `argparse`: `--path` argument (required, `-h` help, `nargs="+"` for many files)
 - [x] Finish the multi-file `--path` loop in `file_loader.py`
-- [ ] `sys.argv`
-- [ ] Debugging with VS Code breakpoints and `breakpoint()` / pdb
-- [ ] `os` and `subprocess`
-- [ ] `pip` / `uv`, `requirements.txt`
-- [ ] Handle `KeyError` (practice)
+- [x] `sys.argv`
+- [x] Debugging with VS Code breakpoints and `breakpoint()` / pdb
+- [x] `os` and `subprocess`
+- [x] `pip` / `uv`, `requirements.txt`
+- [x] Handle `KeyError` (practice)
 
-### Day 7: Object-oriented programming ⬜
+### Day 7: Object-oriented programming 🟡
 - [ ] Classes, `__init__`, `self`, instance vs class attributes, methods
 - [ ] Inheritance and `super()`, `__str__`/`__repr__`, `@property`, `@dataclass`
 - [ ] Practice: `BankAccount`; `Shape` → `Circle`, `Rectangle`; convert one class to a dataclass
