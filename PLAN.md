@@ -1,0 +1,128 @@
+# 15-Day Python Plan for AI, ML, GenAI & Agentic AI
+
+Full plan (PDF): [docs/15-day-plan.pdf](docs/15-day-plan.pdf) · Detailed progress notes: [LEARNING_TRACKER.md](LEARNING_TRACKER.md)
+
+**Daily routine (2 hrs):** 30 min learn → 60 min practice → 30 min mini-task + push to Git + 3 lines on what was hard.
+
+**Rules:** type every example yourself · use AI to explain errors, not to write mini-tasks · commit every day · finish an overdue mini-task the next morning before starting a new day · 15-min show-and-tell at the end of each week.
+
+## At a glance
+
+| Day | Topic | Mini-task | Status |
+|---|---|---|---|
+| 1 | Setup, variables, types, I/O | Token-cost calculator | ✅ Done (3 Dec) |
+| 2 | Conditions and loops | Number-guessing game | ✅ Done (3 Dec) |
+| 3 | Lists, tuples, sets, dicts | Word-frequency counter | ✅ Done (3–4 Dec) |
+| 4 | Strings and files (txt, CSV, JSON) | Chat-log parser | ✅ Done (4, 7 Dec) |
+| 5 | Functions and type hints | Text-cleaning module | ✅ Done (7 Dec) |
+| 6 | Modules, packages, errors, logging | Robust file loader | 🟡 In progress (7–9 Dec) |
+| 7 | OOP and dataclasses | Message / Conversation classes | ⬜ |
+| 8 | Generators, decorators, context managers | Retry decorator + streaming generator | ⬜ |
+| 9 | Typing deep-dive + Pydantic | Validate LLM JSON output | ⬜ |
+| 10 | HTTP APIs, env vars, first LLM call | CLI chatbot | ⬜ |
+| 11 | Async Python | Parallel API calls | ⬜ |
+| 12 | NumPy | Cosine similarity on embeddings | ⬜ |
+| 13 | Pandas + Matplotlib | Analyse and chart a dataset | ⬜ |
+| 14 | scikit-learn + tool-calling agent | Train a classifier; build a 1-tool agent | ⬜ |
+| 15 | Testing, project structure, FastAPI | Capstone: agent behind an API | ⬜ |
+
+Gaps left open in finished days: Jupyter notebooks (Day 1); `*args`/`**kwargs`, docstrings and the mutable-default trap only skimmed (Day 5).
+
+---
+
+## Week 1: Python foundations
+
+### Day 1: Setup and first programs ✅
+- [x] Python, VS Code, virtual environment (`uv venv`)
+- [x] Variables, `int` `float` `str` `bool` `None`, `print()`, `input()`, f-strings, operators, `type()` and conversion
+- [x] Mini-task: token-cost calculator → `days/day01/token_cost.py`
+- [x] Git basics: init, add, commit, push, `.gitignore`
+- [ ] Jupyter notebooks (running cells, restarting the kernel, when to move code into `.py` files)
+
+### Day 2: Control flow ✅
+- [x] `if`/`elif`/`else`, `for` + `range()`, `while`, `break`, `continue`, `match`/`case`, truthy/falsy
+- [x] Mini-task: number-guessing game → `days/day02/guess_game.py`
+
+### Day 3: Data structures ✅
+- [x] Lists, tuples, sets, dicts, comprehensions, `enumerate()`, `zip()`
+- [x] Mutability and copying (`copy()` vs `deepcopy()`)
+- [x] `collections`: `Counter`, `defaultdict`, `deque`, `namedtuple`
+- [x] Mini-task: word-frequency counter + chat list → `days/day03/`
+
+### Day 4: Strings and files ✅
+- [x] String methods, `with open(...)`, `pathlib`, `csv`, `json`
+- [x] Mini-task: chat-log parser → `days/day04/chat_parser.py`
+- [x] `re` (`search`, `findall`, `sub`, groups)
+- [x] `datetime` (`strptime`, `strftime`, `timedelta`, `zoneinfo`)
+
+### Day 5: Functions ✅
+- [x] Functions, parameters, `return`, `lambda`, `map`/`filter`, `sorted(key=...)`, type hints
+- [x] Recursion over nested data
+- [x] Mini-task: text-cleaning module (`clean_text`, `remove_stopwords`, `chunk_text`) → `days/day05/text_utils.py`
+- [ ] Revisit: `*args`/`**kwargs`, docstrings, mutable default argument trap (`def f(items=[])`)
+
+### Day 6: Modules, packages and errors 🟡
+- [x] `import`, your own modules, `if __name__ == "__main__":` → `days/day06/utils.py`, `main.py`
+- [x] `try`/`except`/`else`/`finally`, raising errors, custom exceptions
+- [x] `logging` to a file instead of `print`
+- [x] Mini-task: robust file loader (`.txt`/`.csv`/`.json`, clear errors, logging) → `days/day06/file_loader.py`
+- [x] `argparse`: `--path` argument (required, `-h` help, `nargs="+"` for many files)
+- [ ] Finish the multi-file `--path` loop in `file_loader.py`
+- [ ] `sys.argv`
+- [ ] Debugging with VS Code breakpoints and `breakpoint()` / pdb
+- [ ] `os` and `subprocess`
+- [ ] `pip` / `uv`, `requirements.txt`
+- [ ] Handle `KeyError` (practice)
+
+### Day 7: Object-oriented programming ⬜
+- [ ] Classes, `__init__`, `self`, instance vs class attributes, methods
+- [ ] Inheritance and `super()`, `__str__`/`__repr__`, `@property`, `@dataclass`
+- [ ] Practice: `BankAccount`; `Shape` → `Circle`, `Rectangle`; convert one class to a dataclass
+- [ ] Mini-task: `Message(role, content)` + `Conversation` with `add()`, `last(n)`, `to_list()`, `save_json()` (reused on Days 10, 14, 15)
+- [ ] `Enum` (a `Role` enum), `abc` abstract base classes, `typing.Protocol`
+
+## Week 2: Python for AI work
+
+### Day 8: Generators, decorators, context managers ⬜
+- [ ] `iter`/`next`, generators and `yield`, generator expressions
+- [ ] Decorators and `functools.wraps`; context managers and `contextlib.contextmanager`
+- [ ] Practice: big-file line reader generator, `@timer` decorator, timing context manager
+- [ ] Mini-task: `@retry(times=3, delay=1)` decorator + word-by-word "streaming" generator
+
+### Day 9: Typing and Pydantic ⬜
+- [ ] `list[str]`, `dict[str, int]`, `Optional`, `Union`/`|`, `Literal`, `TypedDict`, `mypy`
+- [ ] Pydantic `BaseModel`, validation errors, `model_dump()`, `model_validate_json()`
+- [ ] Practice: type-hint Days 5–7 code; a `User` model fed bad data
+- [ ] Mini-task: validate LLM JSON output with an `InvoiceData` / `TicketSummary` model
+
+### Day 10: APIs and your first LLM call ⬜
+- [ ] HTTP basics, `requests`/`httpx`, API keys in `.env` with `python-dotenv`
+- [ ] One LLM SDK: system prompt, messages, temperature, max tokens
+- [ ] Mini-task: CLI chatbot using `Conversation` (Day 7) + `@retry` (Day 8), exits on `quit`
+- [ ] `sqlite3` (parameterised queries), a look at SQLAlchemy and `pd.read_sql`; save chats to SQLite
+
+### Day 11: Async Python ⬜
+- [ ] `async def`, `await`, `asyncio.run()`, `asyncio.gather()`, `httpx.AsyncClient`, semaphores
+- [ ] Practice: fetch 10 URLs sequentially vs with `gather`
+- [ ] Mini-task: parallel summariser (5 texts at once, measure the speed-up)
+- [ ] Threads vs processes vs async, the GIL, `concurrent.futures`
+
+### Day 12: NumPy ⬜
+- [ ] Arrays, `shape`, `dtype`, `reshape`, indexing, vectorised maths, broadcasting
+- [ ] `np.dot`, `np.linalg.norm`, `mean`, `std`, `argmax`
+- [ ] Mini-task: mini semantic search with `cosine_similarity()` → top-3 results
+
+### Day 13: Pandas and Matplotlib ⬜
+- [ ] `Series`, `DataFrame`, `read_csv`, `loc`/`iloc`, filtering, missing values, `groupby`, `merge`, `apply`
+- [ ] Line, bar and histogram charts
+- [ ] Mini-task: data report (clean, 3 insights, 2 charts, save cleaned CSV)
+
+### Day 14: First ML model and first agent ⬜
+- [ ] scikit-learn: `train_test_split`, `fit`, `predict`, accuracy, confusion matrix
+- [ ] Tool calling: describe a function as a tool (JSON schema via Pydantic), the agent loop
+- [ ] Mini-task: classifier on the Day 13 data + one-tool agent (loop capped at 5 steps)
+
+### Day 15: Testing, structure and capstone ⬜
+- [ ] `pytest` (tests, `assert`, fixtures); project layout (`src/`, `tests/`, `pyproject.toml`, `.env.example`, `README.md`)
+- [ ] FastAPI basics (routes, Pydantic models, `uvicorn`, `/docs`)
+- [ ] Capstone: Day 14 agent behind `POST /chat` with logging, retries, 3+ tests, README; demo to the team
