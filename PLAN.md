@@ -67,7 +67,7 @@ Gaps left open in finished days: Jupyter notebooks (Day 1); `*args`/`**kwargs`, 
 - [x] `logging` to a file instead of `print`
 - [x] Mini-task: robust file loader (`.txt`/`.csv`/`.json`, clear errors, logging) → `days/day06/file_loader.py`
 - [x] `argparse`: `--path` argument (required, `-h` help, `nargs="+"` for many files)
-- [ ] Finish the multi-file `--path` loop in `file_loader.py`
+- [x] Finish the multi-file `--path` loop in `file_loader.py`
 - [ ] `sys.argv`
 - [ ] Debugging with VS Code breakpoints and `breakpoint()` / pdb
 - [ ] `os` and `subprocess`

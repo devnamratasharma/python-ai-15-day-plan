@@ -47,11 +47,16 @@ def load_file(path: str):
 
 
 if __name__ == "__main__":
-    files = ["notes.txt", "missing.txt", "photo.png", "user.json", "users.csv","missing.json"]
+    import argparse
+    
+    parser = argparse.ArgumentParser(description="Load a .txt, .json or .csv file")
+    parser.add_argument("--path", nargs="+",  required=True, help="File to load")
+    args = parser.parse_args()
 
-    for f in files:
+    for arg in args.path:
         try:
-            data = load_file(f)
-            print(f"Loaded {f}: {type(data).__name__}")
+            data = load_file(arg)
+            print(f"Loaded {arg}: {type(data).__name__}")
+            print(data)
         except (FileNotFoundError, ValueError) as e:
-            print(f"Skipped {f}: {e}")
+            print(f"Skipped {arg}: {e}")
