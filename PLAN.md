@@ -16,8 +16,8 @@ Full plan (PDF): [docs/15-day-plan.pdf](docs/15-day-plan.pdf) · Detailed progre
 | 4 | Strings and files (txt, CSV, JSON) | Chat-log parser | ✅ Done (4, 7 Dec) |
 | 5 | Functions and type hints | Text-cleaning module | ✅ Done (7 Dec) |
 | 6 | Modules, packages, errors, logging | Robust file loader | ✅ Done (7–9 Dec) |
-| 7 | OOP and dataclasses | Message / Conversation classes | 🟡 In progress (9 Dec) |
-| 8 | Generators, decorators, context managers | Retry decorator + streaming generator | ⬜ |
+| 7 | OOP and dataclasses | Message / Conversation classes | ✅ Done (9–11 Dec) |
+| 8 | Generators, decorators, context managers | Retry decorator + streaming generator | 🟡 In progress (11 Dec) |
 | 9 | Typing deep-dive + Pydantic | Validate LLM JSON output | ⬜ |
 | 10 | HTTP APIs, env vars, first LLM call | CLI chatbot | ⬜ |
 | 11 | Async Python | Parallel API calls | ⬜ |
@@ -74,16 +74,16 @@ Gaps left open in finished days: Jupyter notebooks (Day 1); `*args`/`**kwargs`, 
 - [x] `pip` / `uv`, `requirements.txt`
 - [x] Handle `KeyError` (practice)
 
-### Day 7: Object-oriented programming 🟡
-- [ ] Classes, `__init__`, `self`, instance vs class attributes, methods
-- [ ] Inheritance and `super()`, `__str__`/`__repr__`, `@property`, `@dataclass`
-- [ ] Practice: `BankAccount`; `Shape` → `Circle`, `Rectangle`; convert one class to a dataclass
-- [ ] Mini-task: `Message(role, content)` + `Conversation` with `add()`, `last(n)`, `to_list()`, `save_json()` (reused on Days 10, 14, 15)
-- [ ] `Enum` (a `Role` enum), `abc` abstract base classes, `typing.Protocol`
+### Day 7: Object-oriented programming ✅
+- [x] Classes, `__init__`, `self`, instance vs class attributes, methods
+- [x] Inheritance and `super()`, `__str__`/`__repr__`, `@property`, `@dataclass`
+- [ ] (skipped) Practice: `BankAccount`; `Shape` → `Circle`, `Rectangle`; convert one class to a dataclass
+- [x] Mini-task: `Message(role, content)` + `Conversation` with `add()`, `last(n)`, `to_list()`, `save_json()` (reused on Days 10, 14, 15)
+- [x] `Enum` (a `Role` enum), `abc` abstract base classes, `typing.Protocol`
 
 ## Week 2: Python for AI work
 
-### Day 8: Generators, decorators, context managers ⬜
+### Day 8: Generators, decorators, context managers 🟡
 - [ ] `iter`/`next`, generators and `yield`, generator expressions
 - [ ] Decorators and `functools.wraps`; context managers and `contextlib.contextmanager`
 - [ ] Practice: big-file line reader generator, `@timer` decorator, timing context manager
