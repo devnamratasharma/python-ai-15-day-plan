@@ -17,8 +17,8 @@ Full plan (PDF): [docs/15-day-plan.pdf](docs/15-day-plan.pdf) · Detailed progre
 | 5 | Functions and type hints | Text-cleaning module | ✅ Done (7 Dec) |
 | 6 | Modules, packages, errors, logging | Robust file loader | ✅ Done (7–9 Dec) |
 | 7 | OOP and dataclasses | Message / Conversation classes | ✅ Done (9–11 Dec) |
-| 8 | Generators, decorators, context managers | Retry decorator + streaming generator | 🟡 In progress (11 Dec) |
-| 9 | Typing deep-dive + Pydantic | Validate LLM JSON output | ⬜ |
+| 8 | Generators, decorators, context managers | Retry decorator + streaming generator | ✅ Done (11–14 Dec) |
+| 9 | Typing deep-dive + Pydantic | Validate LLM JSON output | 🟡 In progress (14 Dec) |
 | 10 | HTTP APIs, env vars, first LLM call | CLI chatbot | ⬜ |
 | 11 | Async Python | Parallel API calls | ⬜ |
 | 12 | NumPy | Cosine similarity on embeddings | ⬜ |
@@ -83,13 +83,13 @@ Gaps left open in finished days: Jupyter notebooks (Day 1); `*args`/`**kwargs`, 
 
 ## Week 2: Python for AI work
 
-### Day 8: Generators, decorators, context managers 🟡
-- [ ] `iter`/`next`, generators and `yield`, generator expressions
-- [ ] Decorators and `functools.wraps`; context managers and `contextlib.contextmanager`
-- [ ] Practice: big-file line reader generator, `@timer` decorator, timing context manager
-- [ ] Mini-task: `@retry(times=3, delay=1)` decorator + word-by-word "streaming" generator
+### Day 8: Generators, decorators, context managers ✅
+- [x] `iter`/`next`, generators and `yield`, generator expressions
+- [x] Decorators and `functools.wraps`; context managers and `contextlib.contextmanager`
+- [x] Practice: timing context manager (REPL) · skipped: big-file reader, `@timer` decorator
+- [x] Mini-task: `@retry(times=3, delay=1)` decorator + word-by-word "streaming" generator
 
-### Day 9: Typing and Pydantic ⬜
+### Day 9: Typing and Pydantic 🟡
 - [ ] `list[str]`, `dict[str, int]`, `Optional`, `Union`/`|`, `Literal`, `TypedDict`, `mypy`
 - [ ] Pydantic `BaseModel`, validation errors, `model_dump()`, `model_validate_json()`
 - [ ] Practice: type-hint Days 5–7 code; a `User` model fed bad data
