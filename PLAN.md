@@ -18,8 +18,8 @@ Full plan (PDF): [docs/15-day-plan.pdf](docs/15-day-plan.pdf) · Detailed progre
 | 6 | Modules, packages, errors, logging | Robust file loader | ✅ Done (7–9 Dec) |
 | 7 | OOP and dataclasses | Message / Conversation classes | ✅ Done (9–11 Dec) |
 | 8 | Generators, decorators, context managers | Retry decorator + streaming generator | ✅ Done (11–14 Dec) |
-| 9 | Typing deep-dive + Pydantic | Validate LLM JSON output | 🟡 In progress (14 Dec) |
-| 10 | HTTP APIs, env vars, first LLM call | CLI chatbot | ⬜ |
+| 9 | Typing deep-dive + Pydantic | Validate LLM JSON output | ✅ Done (14–15 Dec) |
+| 10 | HTTP APIs, env vars, first LLM call | CLI chatbot | 🟡 In progress (15 Dec) |
 | 11 | Async Python | Parallel API calls | ⬜ |
 | 12 | NumPy | Cosine similarity on embeddings | ⬜ |
 | 13 | Pandas + Matplotlib | Analyse and chart a dataset | ⬜ |
@@ -89,13 +89,13 @@ Gaps left open in finished days: Jupyter notebooks (Day 1); `*args`/`**kwargs`, 
 - [x] Practice: timing context manager (REPL) · skipped: big-file reader, `@timer` decorator
 - [x] Mini-task: `@retry(times=3, delay=1)` decorator + word-by-word "streaming" generator
 
-### Day 9: Typing and Pydantic 🟡
-- [ ] `list[str]`, `dict[str, int]`, `Optional`, `Union`/`|`, `Literal`, `TypedDict`, `mypy`
-- [ ] Pydantic `BaseModel`, validation errors, `model_dump()`, `model_validate_json()`
-- [ ] Practice: type-hint Days 5–7 code; a `User` model fed bad data
-- [ ] Mini-task: validate LLM JSON output with an `InvoiceData` / `TicketSummary` model
+### Day 9: Typing and Pydantic ✅
+- [x] `list[str]`, `dict[str, int]`, `Optional`, `Union`/`|`, `Literal`, `TypedDict`, `mypy`
+- [x] Pydantic `BaseModel`, validation errors, `model_dump()`, `model_validate_json()`
+- [x] Practice: a `User` model fed bad data (type-hinting Days 5–7 code skipped)
+- [x] Mini-task: validate LLM JSON output with a `TicketSummary` model
 
-### Day 10: APIs and your first LLM call ⬜
+### Day 10: APIs and your first LLM call 🟡
 - [ ] HTTP basics, `requests`/`httpx`, API keys in `.env` with `python-dotenv`
 - [ ] One LLM SDK: system prompt, messages, temperature, max tokens
 - [ ] Mini-task: CLI chatbot using `Conversation` (Day 7) + `@retry` (Day 8), exits on `quit`
