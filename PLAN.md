@@ -19,7 +19,7 @@ Full plan (PDF): [docs/15-day-plan.pdf](docs/15-day-plan.pdf) · Detailed progre
 | 7 | OOP and dataclasses | Message / Conversation classes | ✅ Done (9–11 Dec) |
 | 8 | Generators, decorators, context managers | Retry decorator + streaming generator | ✅ Done (11–14 Dec) |
 | 9 | Typing deep-dive + Pydantic | Validate LLM JSON output | ✅ Done (14–15 Dec) |
-| 10 | HTTP APIs, env vars, first LLM call | CLI chatbot | 🟡 In progress (15 Dec) |
+| 10 | HTTP APIs, env vars, first LLM call | CLI chatbot | 🟡 In progress (15–16 Dec), LLM call waiting on API key |
 | 11 | Async Python | Parallel API calls | ⬜ |
 | 12 | NumPy | Cosine similarity on embeddings | ⬜ |
 | 13 | Pandas + Matplotlib | Analyse and chart a dataset | ⬜ |
@@ -96,10 +96,10 @@ Gaps left open in finished days: Jupyter notebooks (Day 1); `*args`/`**kwargs`, 
 - [x] Mini-task: validate LLM JSON output with a `TicketSummary` model
 
 ### Day 10: APIs and your first LLM call 🟡
-- [ ] HTTP basics, `requests`/`httpx`, API keys in `.env` with `python-dotenv`
-- [ ] One LLM SDK: system prompt, messages, temperature, max tokens
-- [ ] Mini-task: CLI chatbot using `Conversation` (Day 7) + `@retry` (Day 8), exits on `quit`
-- [ ] `sqlite3` (parameterised queries), a look at SQLAlchemy and `pd.read_sql`; save chats to SQLite
+- [x] HTTP basics, `requests`/`httpx`, API keys in `.env` with `python-dotenv`
+- [ ] One LLM SDK: system prompt, messages, temperature, max tokens (⏳ waiting for an API key)
+- [ ] Mini-task: CLI chatbot using `Conversation` (Day 7) + `@retry` (Day 8), exits on `quit` (built with a fake LLM; real call pending API key)
+- [x] `sqlite3` (parameterised queries); save chats to SQLite (SQLAlchemy / `pd.read_sql` look not done yet)
 
 ### Day 11: Async Python ⬜
 - [ ] `async def`, `await`, `asyncio.run()`, `asyncio.gather()`, `httpx.AsyncClient`, semaphores

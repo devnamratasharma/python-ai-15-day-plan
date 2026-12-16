@@ -12,5 +12,6 @@ mypy-extensions==1.2.0
 pathspec==1.1.1
 pydantic==2.14.4
 pydantic-core==2.50.5
+python-dotenv==1.2.4
 typing-extensions==4.16.0
 typing-inspection==0.4.5
