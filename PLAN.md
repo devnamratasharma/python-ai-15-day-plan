@@ -20,7 +20,7 @@ Full plan (PDF): [docs/15-day-plan.pdf](docs/15-day-plan.pdf) · Detailed progre
 | 8 | Generators, decorators, context managers | Retry decorator + streaming generator | ✅ Done (11–14 Dec) |
 | 9 | Typing deep-dive + Pydantic | Validate LLM JSON output | ✅ Done (14–15 Dec) |
 | 10 | HTTP APIs, env vars, first LLM call | CLI chatbot | 🟡 In progress (15–16 Dec), LLM call waiting on API key |
-| 11 | Async Python | Parallel API calls | ⬜ |
+| 11 | Async Python | Parallel API calls | ✅ Done (16–17 Dec) |
 | 12 | NumPy | Cosine similarity on embeddings | ⬜ |
 | 13 | Pandas + Matplotlib | Analyse and chart a dataset | ⬜ |
 | 14 | scikit-learn + tool-calling agent | Train a classifier; build a 1-tool agent | ⬜ |
@@ -101,11 +101,11 @@ Gaps left open in finished days: Jupyter notebooks (Day 1); `*args`/`**kwargs`, 
 - [ ] Mini-task: CLI chatbot using `Conversation` (Day 7) + `@retry` (Day 8), exits on `quit` (built with a fake LLM; real call pending API key)
 - [x] `sqlite3` (parameterised queries); save chats to SQLite (SQLAlchemy / `pd.read_sql` look not done yet)
 
-### Day 11: Async Python ⬜
-- [ ] `async def`, `await`, `asyncio.run()`, `asyncio.gather()`, `httpx.AsyncClient`, semaphores
-- [ ] Practice: fetch 10 URLs sequentially vs with `gather`
-- [ ] Mini-task: parallel summariser (5 texts at once, measure the speed-up)
-- [ ] Threads vs processes vs async, the GIL, `concurrent.futures`
+### Day 11: Async Python ✅
+- [x] `async def`, `await`, `asyncio.run()`, `asyncio.gather()`, `httpx.AsyncClient`, semaphores
+- [x] Practice: sequential vs `gather` (fake calls), 5 URLs with `httpx.AsyncClient`
+- [x] Mini-task: parallel summariser (5 texts at once, measure the speed-up) — fake LLM, real call pending API key
+- [ ] Threads vs processes vs async, the GIL, `concurrent.futures` (not covered yet)
 
 ### Day 12: NumPy ⬜
 - [ ] Arrays, `shape`, `dtype`, `reshape`, indexing, vectorised maths, broadcasting
