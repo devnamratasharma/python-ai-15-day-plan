@@ -21,7 +21,7 @@ Full plan (PDF): [docs/15-day-plan.pdf](docs/15-day-plan.pdf) · Detailed progre
 | 9 | Typing deep-dive + Pydantic | Validate LLM JSON output | ✅ Done (14–15 Dec) |
 | 10 | HTTP APIs, env vars, first LLM call | CLI chatbot | 🟡 In progress (15–16 Dec), LLM call waiting on API key |
 | 11 | Async Python | Parallel API calls | ✅ Done (16–17 Dec) |
-| 12 | NumPy | Cosine similarity on embeddings | ⬜ |
+| 12 | NumPy | Cosine similarity on embeddings | ✅ Done (18–22 Dec) |
 | 13 | Pandas + Matplotlib | Analyse and chart a dataset | ⬜ |
 | 14 | scikit-learn + tool-calling agent | Train a classifier; build a 1-tool agent | ⬜ |
 | 15 | Testing, project structure, FastAPI | Capstone: agent behind an API | ⬜ |
@@ -107,10 +107,10 @@ Gaps left open in finished days: Jupyter notebooks (Day 1); `*args`/`**kwargs`, 
 - [x] Mini-task: parallel summariser (5 texts at once, measure the speed-up) — fake LLM, real call pending API key
 - [ ] Threads vs processes vs async, the GIL, `concurrent.futures` (not covered yet)
 
-### Day 12: NumPy ⬜
-- [ ] Arrays, `shape`, `dtype`, `reshape`, indexing, vectorised maths, broadcasting
-- [ ] `np.dot`, `np.linalg.norm`, `mean`, `std`, `argmax`
-- [ ] Mini-task: mini semantic search with `cosine_similarity()` → top-3 results
+### Day 12: NumPy ✅
+- [x] Arrays, `shape`, `dtype`, `reshape`, indexing, vectorised maths, broadcasting (self-studied; quick check passed)
+- [x] `np.dot`, `np.linalg.norm`, `np.argsort` (`mean`, `std`, `argmax` not practised separately)
+- [x] Mini-task: mini semantic search with `cosine_similarity()` → top-3 results (fake embeddings until an API key is available)
 
 ### Day 13: Pandas and Matplotlib ⬜
 - [ ] `Series`, `DataFrame`, `read_csv`, `loc`/`iloc`, filtering, missing values, `groupby`, `merge`, `apply`
