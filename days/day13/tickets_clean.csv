@@ -1,0 +1,41 @@
+ticket_id,created_at,category,priority,response_hours,resolved,text
+1011,2026-12-01,billing,high,47.7,no,Subscription price increased without notice
+1032,2026-12-01,login,unknown,31.4,yes,Password reset email not arriving
+1005,2026-12-02,login,unknown,5.1,yes,Login page keeps loading
+1020,2026-12-02,billing,low,30.6,no,Payment failed but money deducted
+1021,2026-12-02,billing,high,15.3,yes,Subscription price increased without notice
+1001,2026-12-03,bug,low,26.2,yes,Export to PDF is broken
+1013,2026-12-03,bug,high,41.9,yes,Search returns wrong results
+1029,2026-12-03,feature_request,unknown,38.5,yes,Add option to schedule reports
+1003,2026-12-04,billing,low,27.9,no,Refund not received yet
+1007,2026-12-04,bug,unknown,4.4,no,Search returns wrong results
+1015,2026-12-04,feature_request,medium,31.8,yes,Allow multiple users per account
+1027,2026-12-04,billing,high,10.2,yes,Payment failed but money deducted
+1038,2026-12-04,billing,low,24.6,yes,I was charged twice this month
+1016,2026-12-05,login,medium,18.0,yes,Password reset email not arriving
+1019,2026-12-06,billing,low,26.2,yes,Invoice shows wrong amount
+1039,2026-12-06,feature_request,low,10.0,no,Allow multiple users per account
+1009,2026-12-08,login,unknown,26.2,yes,Account locked after 3 attempts
+1017,2026-12-08,billing,unknown,19.1,no,I was charged twice this month
+1026,2026-12-08,bug,unknown,16.9,yes,Export to PDF is broken
+1002,2026-12-09,billing,low,3.8,yes,I was charged twice this month
+1004,2026-12-09,billing,high,26.2,yes,How do I update my card details
+1014,2026-12-09,feature_request,medium,41.5,no,Need a mobile app for iPad
+1036,2026-12-09,login,high,29.4,yes,Password reset email not arriving
+1040,2026-12-09,feature_request,unknown,42.1,no,Add option to schedule reports
+1006,2026-12-10,billing,unknown,37.4,no,Invoice shows wrong amount
+1037,2026-12-10,feature_request,low,26.2,yes,Please add dark mode
+1012,2026-12-11,feature_request,high,29.5,no,Can you add export to Excel
+1018,2026-12-11,feature_request,medium,26.2,yes,Can you add export to Excel
+1035,2026-12-11,feature_request,low,44.1,yes,Allow multiple users per account
+1008,2026-12-12,bug,low,6.1,no,Export to PDF is broken
+1010,2026-12-12,bug,high,22.2,yes,Search returns wrong results
+1022,2026-12-12,bug,unknown,1.6,yes,Dashboard shows blank screen
+1030,2026-12-12,feature_request,unknown,47.7,yes,Allow multiple users per account
+1023,2026-12-13,billing,unknown,33.6,no,Refund not received yet
+1024,2026-12-13,bug,low,16.2,yes,Dashboard shows blank screen
+1028,2026-12-13,bug,unknown,26.2,no,Dashboard shows blank screen
+1031,2026-12-13,feature_request,low,47.1,yes,Can you add export to Excel
+1034,2026-12-13,login,high,40.1,yes,Account locked after 3 attempts
+1025,2026-12-14,login,medium,23.9,yes,Cannot log in to my account
+1033,2026-12-14,feature_request,medium,26.2,yes,Allow multiple users per account

@@ -22,7 +22,7 @@ Full plan (PDF): [docs/15-day-plan.pdf](docs/15-day-plan.pdf) · Detailed progre
 | 10 | HTTP APIs, env vars, first LLM call | CLI chatbot | 🟡 In progress (15–16 Dec), LLM call waiting on API key |
 | 11 | Async Python | Parallel API calls | ✅ Done (16–17 Dec) |
 | 12 | NumPy | Cosine similarity on embeddings | ✅ Done (18–22 Dec) |
-| 13 | Pandas + Matplotlib | Analyse and chart a dataset | ⬜ |
+| 13 | Pandas + Matplotlib | Analyse and chart a dataset | ✅ Done (22–24 Dec) |
 | 14 | scikit-learn + tool-calling agent | Train a classifier; build a 1-tool agent | ⬜ |
 | 15 | Testing, project structure, FastAPI | Capstone: agent behind an API | ⬜ |
 
@@ -112,10 +112,10 @@ Gaps left open in finished days: Jupyter notebooks (Day 1); `*args`/`**kwargs`, 
 - [x] `np.dot`, `np.linalg.norm`, `np.argsort` (`mean`, `std`, `argmax` not practised separately)
 - [x] Mini-task: mini semantic search with `cosine_similarity()` → top-3 results (fake embeddings until an API key is available)
 
-### Day 13: Pandas and Matplotlib ⬜
-- [ ] `Series`, `DataFrame`, `read_csv`, `loc`/`iloc`, filtering, missing values, `groupby`, `merge`, `apply`
-- [ ] Line, bar and histogram charts
-- [ ] Mini-task: data report (clean, 3 insights, 2 charts, save cleaned CSV)
+### Day 13: Pandas and Matplotlib ✅
+- [x] `Series`, `DataFrame`, `read_csv`, `loc`/`iloc`, filtering, missing values, `groupby`, `merge`, `apply` (self-studied from ChatGPT; not practised hands-on here)
+- [x] Line, bar and histogram charts (bar + histogram used in the report)
+- [x] Mini-task: data report (clean, 3 insights, 2 charts, save cleaned CSV) — written by mentor on the learner's request
 
 ### Day 14: First ML model and first agent ⬜
 - [ ] scikit-learn: `train_test_split`, `fit`, `predict`, accuracy, confusion matrix
